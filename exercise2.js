@@ -1,5 +1,4 @@
 function sum(n) {
-    // Check if n is a number
     if (typeof n !== "number" || n !== parseInt(n)) {
         return "The value passed is not a number";
     }
